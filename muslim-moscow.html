@@ -3,13 +3,50 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
-  <title data-key="page_title">MARIANNA - Muslim Moscow: Data-Driven Research & Product Design</title>
-  <meta name="description" content="Кейс Muslim Moscow: как результаты глубинных интервью и количественного опроса (67 респондентов) превратились в конкретные решения продукта. UX/UI и фронтенд.">
-  
+  <title>Muslim Moscow — UX/UI & Product Design Case Study | Marianna Sumina (Марианна Сумина)</title>
+  <meta name="description" content="Продуктовый кейс Muslim Moscow от дизайнера Марианны Суминой (Marianna Sumina): UX-исследование (CustDev на 67 респондентов), проектирование интерфейса, интерактивная карта халяль-мест и чеклист адаптации на 22 дня.">
+  <meta name="keywords" content="Muslim Moscow, Marianna Sumina, Марианна Сумина, UX/UI кейс, продуктовый дизайн, CustDev, халяль гид Москва, портфолио UX дизайнера">
+  <meta name="author" content="Marianna Sumina">
+  <link rel="canonical" href="https://www.mariannasumina.com/muslim-moscow.html">
+
+  <meta property="og:title" content="Muslim Moscow — Data-Driven Product Design by Marianna Sumina">
+  <meta property="og:description" content="Как результаты опроса 67 респондентов превратились в городской гид для мусульман в Москве. Исследование, UX-сценарии и фронтенд MVP.">
+  <meta property="og:image" content="https://www.mariannasumina.com/imgs/og-preview-muslim-moscow.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:url" content="https://www.mariannasumina.com/muslim-moscow.html">
+  <meta property="og:type" content="article">
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
-  
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Muslim Moscow: Data-Driven Research & Product Design",
+    "image": "https://www.mariannasumina.com/imgs/og-preview-muslim-moscow.jpg",
+    "datePublished": "2026-01-01",
+    "author": {
+      "@type": "Person",
+      "name": "Marianna Sumina",
+      "alternateName": "Марианна Сумина",
+      "url": "https://www.mariannasumina.com/"
+    },
+    "about": {
+      "@type": "SoftwareApplication",
+      "name": "Muslim Moscow",
+      "applicationCategory": "TravelApplication",
+      "operatingSystem": "Web",
+      "author": {
+        "@type": "Person",
+        "name": "Marianna Sumina"
+      }
+    }
+  }
+  </script>
+
   <style>
     * { margin: 0; padding: 0; box-sizing: border-box; }
     :root {
@@ -99,7 +136,7 @@
       margin: 0 auto 2rem auto; max-width: 700px;
     }
     .section-block strong { color: var(--fg); font-weight: 500; }
-    
+
     .mockup-image {
       width: 100%; max-width: 800px; margin: 0 auto;
       background-color: var(--card-bg); border: 1px solid var(--line);
@@ -198,6 +235,15 @@
       margin: 0.25rem;
     }
 
+    .author-signature {
+      font-size: 13px;
+      color: var(--fg);
+      max-width: 800px;
+      margin: 2rem auto 0 auto;
+      text-align: center;
+      line-height: 1.6;
+    }
+
     .page-footer {
       margin-top: 6rem; padding-top: 2rem; border-top: 1px solid var(--line);
       display: flex; justify-content: flex-end;
@@ -214,15 +260,15 @@
     }
     .phone-frame {
       width: 100%;
-      max-width: 380px; 
-      height: 700px;    
+      max-width: 380px;
+      height: 700px;
       border: 12px solid #1a1a1a;
       border-radius: 40px;
       overflow: hidden;
       background-color: #fff;
       box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
       position: relative;
-      padding-top: 20px; 
+      padding-top: 20px;
     }
     .phone-notch {
       position: absolute;
@@ -237,7 +283,7 @@
       width: 100%;
       height: 100%;
       border: none;
-      border-radius: 20px; 
+      border-radius: 20px;
     }
 
     @media (max-width: 768px) {
@@ -285,11 +331,11 @@
   <div class="section-block">
     <h2 data-key="sec_live_title">Посмотреть вживую</h2>
     <p data-key="sec_live_desc">Попробуйте интерактивный прототип прямо на этой странице. Вы можете кликать по карте, искать места и открывать карточки.</p>
-    
+
     <div class="live-preview-container">
       <div class="phone-frame">
         <div class="phone-notch"></div>
-        <iframe src="https://muslim-moscow.ru/" title="Muslim Moscow MVP" loading="lazy" referrerpolicy="no-referrer"></iframe>
+        <iframe src="https://muslim-moscow.ru/" title="Muslim Moscow MVP by Marianna Sumina" loading="lazy" referrerpolicy="no-referrer"></iframe>
       </div>
     </div>
     <div style="margin-top: 1.5rem; text-align: center;">
@@ -300,7 +346,7 @@
   <div class="section-block">
     <h2 data-key="sec_research_title">Исследования и инсайты</h2>
     <p data-key="sec_research_desc">Перед проектированием интерфейса я провела серию глубинных интервью (CustDev) и количественный опрос среди 67 мусульман, живущих в Москве или приезжающих в город (35 женщин и 32 мужчины).</p>
-    
+
     <div class="stats-grid">
       <div class="stat-card">
         <div class="stat-number">72%</div>
@@ -347,7 +393,7 @@
 
   <div class="section-block">
     <h2 data-key="sec_solutions_title">Ключевые продуктовые и UX-решения</h2>
-    
+
     <div style="text-align: left; max-width: 800px; margin: 0 auto;">
       <h3 style="font-size: 16px; margin-bottom: 0.5rem; color: var(--fg);" data-key="sol1_t">1. Адаптивный онбординг без лишних барьеров</h3>
       <p style="margin-bottom: 2rem;" data-key="sol1_d">Вместо регистрации приложение задаёт два коротких вопроса при первом входе. Они появляются как сообщения в чате поверх размытого приложения, а варианты ответа выглядят как реплики пользователя, поэтому прохождение занимает несколько секунд. Сценарий «Впервые в Москве» и «Живу здесь»: для новичков включается режим адаптации, для постоянных жителей — быстрый доступ к карте и поиску.</p>
@@ -366,7 +412,7 @@
   <div class="section-block">
     <h2 data-key="sec_mockup_title">Мокап приложения</h2>
     <div class="mockup-image">
-      <img src="imgs/muslim_mockup.jpg" alt="Мокап Muslim Moscow" style="width: 100%; display: block;" onerror="this.style.display='none'; this.parentElement.innerHTML='<div style=\'padding:4rem;text-align:center;color:#999;font-size:12px;letter-spacing:0.1em;\'>[ Изображение: Мокап Muslim Moscow ]</div>';">
+      <img src="imgs/muslim_mockup.jpg" alt="Интерфейс приложения Muslim Moscow — дизайн Марианны Суминой (Marianna Sumina)" style="width: 100%; display: block;" onerror="this.style.display='none'; this.parentElement.innerHTML='<div style=\'padding:4rem;text-align:center;color:#999;font-size:12px;letter-spacing:0.1em;\'>[ Изображение: Мокап Muslim Moscow ]</div>';">
     </div>
     <div class="mockup-caption" data-key="mockup_caption">Главный экран и интерактивная карта с фильтрами</div>
   </div>
@@ -374,7 +420,7 @@
   <div class="section-block">
     <h2 data-key="sec_flows_title">Пользовательские сценарии</h2>
     <p data-key="sec_flows_desc">Схемы показывают все пути пользователя в приложении: от первого входа до чеклиста и профиля.</p>
-    
+
     <div class="accordion">
       <div class="accordion-header" onclick="toggleAccordion(this)">
         <span data-key="flow1_header">Онбординг · 2 вопроса, 2 ветки</span>
@@ -501,7 +547,7 @@
   <div class="section-block">
     <h2 data-key="sec_data_title">Сырые данные (Data-Driven)</h2>
     <p data-key="sec_data_desc">Ниже представлены обезличенные ответы респондентов, которые легли в основу продуктовых решений.</p>
-    
+
     <div class="accordion">
       <div class="accordion-header" onclick="toggleAccordion(this)">
         <span data-key="table_header">Посмотреть таблицу ответов (67 респондентов)</span>
@@ -542,6 +588,9 @@
       <span class="role-tag" data-key="role4">UI/UX-дизайн</span>
       <span class="role-tag" data-key="role5">Фронтенд-разработка MVP</span>
     </p>
+    <p class="author-signature" data-key="author_signature">
+      Автор проекта и исследования: Марианна Сумина (Marianna Sumina) — Product Management, UX-исследования (CustDev), UI/UX-дизайн, фронтенд-разработка MVP.
+    </p>
   </div>
 
   <div class="page-footer">
@@ -553,7 +602,7 @@
 <script>
   const translations = {
     ru: {
-      page_title: 'MARIANNA - Muslim Moscow: Data-Driven Research & Product Design',
+      page_title: 'Muslim Moscow — UX/UI & Product Design Case Study | Marianna Sumina (Марианна Сумина)',
       back_btn: '← НАЗАД', nav_projects: 'ПРОЕКТЫ', nav_contact: 'КОНТАКТ',
       hero_sub: 'RESEARCH · PRODUCT DESIGN · UX RESEARCH · 2026',
       meta_resp: '67 РЕСПОНДЕНТОВ', meta_data: 'DATA-DRIVEN ПОДХОД', meta_mvp: 'ОТКРЫТЬ MVP →',
@@ -592,10 +641,11 @@
       th_gender: 'Пол', th_time: 'Как давно в Москве?', th_freq: 'Как часто ищете места?', th_where: 'Где ищете?', th_hard: 'Что сложно?', th_hardest: 'Что сложнее всего найти?', th_beauty: 'Важность Muslim-friendly салонов', th_salon: 'Что важно при выборе салона?', th_useful: 'Что полезно в первые недели?', th_helpful: 'Насколько полезна подборка?', th_features: 'Какими функциями пользовались бы?', th_wish: 'Что хотели бы видеть?',
       sec_role_title: 'Моя роль',
       role1: 'Product Management', role2: 'UX-исследования (CustDev)', role3: 'Информационная архитектура', role4: 'UI/UX-дизайн', role5: 'Фронтенд-разработка MVP',
+      author_signature: 'Автор проекта и исследования: Марианна Сумина (Marianna Sumina) — Product Management, UX-исследования (CustDev), UI/UX-дизайн, фронтенд-разработка MVP.',
       footer_next: 'В начало →'
     },
     en: {
-      page_title: 'MARIANNA - Muslim Moscow: Data-Driven Research & Product Design',
+      page_title: 'Muslim Moscow — UX/UI & Product Design Case Study | Marianna Sumina (Марианна Сумина)',
       back_btn: '← BACK', nav_projects: 'PROJECTS', nav_contact: 'CONTACT',
       hero_sub: 'RESEARCH · PRODUCT DESIGN · UX RESEARCH · 2026',
       meta_resp: '67 RESPONDENTS', meta_data: 'DATA-DRIVEN APPROACH', meta_mvp: 'OPEN MVP →',
@@ -634,6 +684,7 @@
       th_gender: 'Gender', th_time: 'How long in Moscow?', th_freq: 'How often do you search for places?', th_where: 'Where do you search?', th_hard: 'What is difficult?', th_hardest: 'What is hardest to find?', th_beauty: 'Importance of Muslim-friendly salons', th_salon: 'What is important when choosing a salon?', th_useful: 'What is useful in the first weeks?', th_helpful: 'How useful is the selection?', th_features: 'Which features would you use?', th_wish: 'What would you like to see?',
       sec_role_title: 'My Role',
       role1: 'Product Management', role2: 'UX Research (CustDev)', role3: 'Information Architecture', role4: 'UI/UX Design', role5: 'Frontend Development MVP',
+      author_signature: 'Project and research author: Marianna Sumina (Марианна Сумина) — Product Management, UX Research (CustDev), UI/UX Design, Frontend Development MVP.',
       footer_next: 'Back to start →'
     }
   };
@@ -676,7 +727,7 @@
 
   function setLanguage(lang) {
     document.documentElement.lang = lang;
-    
+
     document.querySelectorAll('[data-key]').forEach(el => {
       const key = el.getAttribute('data-key');
       if (translations[lang] && translations[lang][key]) {
@@ -686,7 +737,7 @@
 
     document.getElementById('langToggle').textContent = lang === 'ru' ? 'EN' : 'RU';
     localStorage.setItem('preferredLanguage', lang);
-    
+
     renderTable(lang);
   }
 
