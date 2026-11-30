@@ -11,26 +11,46 @@
 
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
-  <title>MARIANNA - Cultural design & Typography</title>
-  <meta name="description" content="Портфолио MARIANNA. Разработка визуальных систем, айдентики и типографики для музеев, музыкальных проектов и арт-пространств.">
-  <meta name="keywords" content="культурный дизайн, типографика, айдентика, графический дизайн, портфолио, веб-дизайн, музейный дизайн, Марианна Сумина, Marianna Sumina, Дизайнер Марианна">
-  <meta name="author" content="Marianna">
-  
-  <link rel="alternate" href="https://www.mariannasumina.com/" hreflang="ru" />
-  <link rel="alternate" href="https://www.mariannasumina.com/" hreflang="en" />
-  <link rel="alternate" href="https://www.mariannasumina.com/" hreflang="x-default" />
-  
-  <meta property="og:title" content="MARIANNA - Культурный дизайн и типографика">
-  <meta property="og:description" content="Разработка айдентики и визуальных систем для музеев и культурных проектов.">
-  <meta property="og:image" content="https://www.mariannasumina.com/imgs/mockups.png"> 
+  <title>Marianna Sumina (Марианна Сумина) — Product & UX/UI Designer | Portfolio</title>
+  <meta name="description" content="Портфолио продуктового и UX/UI дизайнера Марианны Суминой (Marianna Sumina). Кейсы: городское приложение Muslim Moscow, Telegram Mini App ЯТЬ (ВШЭ), ребрендинг Калининградского зоопарка.">
+  <meta name="keywords" content="Marianna Sumina, Марианна Сумина, UX/UI designer, Product designer, Muslim Moscow, портфолио дизайнера, ВШЭ, Марианна Сумина вшэ, Марианна Сумина ВШЭ">
+  <meta name="author" content="Marianna Sumina">
+  <link rel="canonical" href="https://www.mariannasumina.com/">
+
+  <meta property="og:title" content="Marianna Sumina (Марианна Сумина) — Product & UX/UI Designer | Portfolio">
+  <meta property="og:description" content="Портфолио: Muslim Moscow, YAT mini-app, Kaliningrad Zoo.">
   <meta property="og:url" content="https://www.mariannasumina.com/">
   <meta property="og:type" content="website">
-  
+  <meta property="og:image" content="https://www.mariannasumina.com/imgs/og-preview.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+
   <link rel="icon" type="image/x-icon" href="/favicon.png">
-  
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Marianna Sumina",
+    "alternateName": "Марианна Сумина",
+    "jobTitle": "Product & UX/UI Designer",
+    "url": "https://www.mariannasumina.com/",
+    "email": "mariannasumina@gmail.com",
+    "image": "https://www.mariannasumina.com/imgs/me.png",
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "Higher School of Economics"
+    },
+    "knowsAbout": ["UX/UI Design", "Product Design", "Frontend Development", "Muslim Moscow"],
+    "sameAs": [
+      "https://t.me/mariannamss"
+    ]
+  }
+  </script>
 
   <style>
     * {
@@ -107,6 +127,15 @@
       font-weight: 500;
       text-transform: uppercase;
       line-height: 1.4;
+    }
+
+    .name-ru {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
     }
 
     .degree-title {
@@ -251,7 +280,7 @@
       overflow: hidden;
       position: relative;
     }
-    
+
     .work-image img {
       width: 100%;
       height: 100%;
@@ -366,14 +395,14 @@
       font-size: 14px;
       margin-top: 30px;
     }
-    
+
     .contact-links a {
       text-decoration: none;
       color: #1a1a1a;
       border-bottom: 1px solid transparent;
       transition: border-color 0.2s;
     }
-    
+
     .contact-links a:hover {
       border-bottom-color: #1a1a1a;
     }
@@ -445,17 +474,17 @@
     <header class="header-cover">
       <div class="left-column">
         <div class="role-title" data-key="role">Product & UX/UI Designer · Frontend</div>
-        <div class="name">
-          MARIANNA<br>
-          SUMINA
-        </div>
+        <h1 class="name">
+          Marianna Sumina
+          <span class="name-ru">Марианна Сумина</span>
+        </h1>
         <div class="degree-title" data-key="degree">Bachelor of Media communications</div>
         <div class="university" data-key="university">Higher School of Economics University</div>
         <div class="contacts">mariannasumina@gmail.com</div>
       </div>
-      
+
       <div class="divider"></div>
-      
+
       <div class="right-column">
         <div class="word">P O R T</div>
         <div class="word">F O –</div>
@@ -476,12 +505,12 @@
 
     <section class="works-section" id="worksSection">
       <h2 class="section-title" data-key="works_title">MY WORKS</h2>
-      
+
       <div class="works-grid">
-        
+
         <a href="web-app.html" class="work-card">
           <div class="work-image">
-            <img src="imgs/YAT_cover.jpg" alt="YAT mini-app" onerror="this.style.display='none';">
+            <img src="imgs/YAT_cover.jpg" alt="YAT Telegram Mini App by Marianna Sumina" onerror="this.style.display='none';">
           </div>
           <h3 class="work-title" data-key="work2_title">"YAT" mini-app</h3>
           <p class="work-description" data-key="work2_desc">Telegram Mini App for the Center for Russian History and Culture at HSE University, which allows students to view the schedule, sign up for events in one click, and accumulate bonus coins for attending.</p>
@@ -490,7 +519,7 @@
         <a href="muslim-moscow.html" class="work-card featured">
           <div class="badge">Featured</div>
           <div class="work-image">
-            <img src="imgs/muslim_cover.jpg" alt="Muslim Moscow" onerror="this.style.display='none';">
+            <img src="imgs/muslim_cover.jpg" alt="Muslim Moscow app interface by Marianna Sumina" onerror="this.style.display='none';">
           </div>
           <h3 class="work-title">Muslim Moscow</h3>
           <p class="work-description" data-key="work1_desc">A personalized city navigator for verified Muslim infrastructure in Moscow (mosques, prayer rooms, and halal establishments) with an adaptation scenario for the first 22 days for residents and visitors of the city.</p>
@@ -498,7 +527,7 @@
 
         <a href="zoo.html" class="work-card">
           <div class="work-image">
-            <img src="imgs/ZOO_cover.jpg" alt="Kaliningrad Zoo" onerror="this.style.display='none';">
+            <img src="imgs/ZOO_cover.jpg" alt="Kaliningrad Zoo rebranding by Marianna Sumina" onerror="this.style.display='none';">
           </div>
           <h3 class="work-title" data-key="work3_title">Kaliningrad Zoo. Rebranding</h3>
           <p class="work-description" data-key="work3_desc">Conceptual rebranding, from the website to the children's souvenir line.</p>
@@ -513,7 +542,7 @@
         You can leave a form<br>
         or send me a letter :)
       </h2>
-      
+
       <div class="form-container">
         <form action="https://formspree.io/f/mjywakqo" method="POST">
           <input type="text" name="name" data-key-placeholder="form_name" placeholder="Ваше имя" required>
@@ -530,7 +559,7 @@
     </section>
 
     <footer class="footer">
-      Marianna Sumina, 2026
+      Marianna Sumina (Марианна Сумина), 2026
     </footer>
 
   </div>
@@ -577,7 +606,7 @@
 
     function setLanguage(lang) {
       document.documentElement.lang = lang;
-      
+
       document.querySelectorAll('[data-key]').forEach(el => {
         const key = el.getAttribute('data-key');
         if (translations[lang] && translations[lang][key]) {
@@ -614,7 +643,7 @@
       const rect = featuredCard.getBoundingClientRect();
       const centerX = rect.left + rect.width / 2 + window.scrollX;
       const centerY = rect.top + rect.height / 2 + window.scrollY;
-      
+
       flashlight.style.setProperty('--x', `${centerX}px`);
       flashlight.style.setProperty('--y', `${centerY}px`);
 
@@ -625,7 +654,7 @@
     }
 
     const worksSection = document.getElementById('worksSection');
-    
+
     if (!isMobile) {
       const observer = new IntersectionObserver((entries) => {
         entries.forEach(entry => {
@@ -643,7 +672,7 @@
           }
         });
       }, { threshold: 0.2 });
-      
+
       observer.observe(worksSection);
     }
   </script>
